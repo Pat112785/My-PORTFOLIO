@@ -1,0 +1,550 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Patrick Godson - Frontend Developer and Software Engineering student building modern, responsive websites.">
+    <title>Patrick Godson | Frontend Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">Patrick<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact" class="nav-btn">Let's Talk</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <p class="hero-label">Frontend Developer | Software Engineering Student</p>
+
+                    <h1>
+                        Building digital
+                        <span>experiences</span>
+                        that make a difference.
+                    </h1>
+
+                    <p class="hero-description">
+                        I'm Patrick Godson, a frontend developer passionate about
+                        creating clean, modern, responsive and user-friendly
+                        websites that help businesses establish a strong online presence.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">Explore My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/Pat112785" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="image-frame">
+                        <img src="image.png" alt="Portrait of Patrick Godson">
+                    </div>
+                    <div class="image-caption">
+                        <span class="status-dot"></span>
+                        Available for opportunities
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-heading">
+                    <span>Get to know me</span>
+                    <h2>About Me</h2>
+                    <p>A little about who I am and what I do.</p>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Turning ideas into functional digital experiences.</h3>
+
+                        <p>
+                            I'm Patrick Godson, a Software Engineering student
+                            and aspiring professional frontend developer. I enjoy
+                            building websites that combine attractive design with
+                            practical functionality.
+                        </p>
+
+                        <p>
+                            My development journey has given me experience working
+                            with HTML, CSS, JavaScript, React and Git. I've worked
+                            on personal projects, collaborative projects and
+                            practical software development tasks.
+                        </p>
+
+                        <p>
+                            I'm continuously improving my skills, learning new
+                            technologies and looking for opportunities to work
+                            with individuals and businesses that need quality
+                            digital solutions.
+                        </p>
+
+                        <a href="#contact" class="btn btn-primary">Work With Me</a>
+                    </div>
+
+                    <div class="about-details">
+                        <div class="about-detail">
+                            <h4>Name</h4>
+                            <p>Patrick Godson</p>
+                        </div>
+
+                        <div class="about-detail">
+                            <h4>Profession</h4>
+                            <p>Frontend Developer</p>
+                        </div>
+
+                        <div class="about-detail">
+                            <h4>Education</h4>
+                            <p>Software Engineering</p>
+                        </div>
+
+                        <div class="about-detail">
+                            <h4>Location</h4>
+                            <p>Nigeria</p>
+                        </div>
+
+                        <div class="about-detail">
+                            <h4>Speciality</h4>
+                            <p>Responsive Websites & Landing Pages</p>
+                        </div>
+
+                        <div class="about-detail">
+                            <h4>Availability</h4>
+                            <p>Open to Opportunities</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <div class="section-heading">
+                    <span>What I work with</span>
+                    <h2>My Skills</h2>
+                    <p>Technologies and tools I use to bring ideas to life.</p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card">
+                        <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                        <h3>HTML5</h3>
+                        <p>Building structured, accessible and semantic web pages.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon"><i class="fab fa-css3-alt"></i></div>
+                        <h3>CSS3</h3>
+                        <p>Creating attractive layouts, animations and responsive designs.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon"><i class="fab fa-js"></i></div>
+                        <h3>JavaScript</h3>
+                        <p>Adding interactivity and useful functionality to websites.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon"><i class="fab fa-react"></i></div>
+                        <h3>React</h3>
+                        <p>Building component-based user interfaces and web applications.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                        <h3>Git & GitHub</h3>
+                        <p>Managing code, tracking changes and collaborating on projects.</p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon"><i class="fas fa-mobile-screen"></i></div>
+                        <h3>Responsive Design</h3>
+                        <p>Building websites that work across phones, tablets and desktops.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="services section" id="services">
+            <div class="container">
+                <div class="section-heading">
+                    <span>What I can do</span>
+                    <h2>My Services</h2>
+                    <p>Practical web solutions for individuals, brands and businesses.</p>
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service-card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Website Development</h3>
+                        <p>Modern websites designed to communicate your brand and serve your customers.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <i class="fas fa-mobile-screen-button"></i>
+                        <h3>Responsive Web Design</h3>
+                        <p>Websites that look and work properly on mobile phones, tablets and computers.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <i class="fas fa-window-maximize"></i>
+                        <h3>Landing Pages</h3>
+                        <p>Professional landing pages designed to present products, services and offers.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <i class="fas fa-code"></i>
+                        <h3>Frontend Development</h3>
+                        <p>Interactive and user-friendly interfaces built with modern frontend technologies.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <i class="fas fa-paint-brush"></i>
+                        <h3>Website Redesign</h3>
+                        <p>Improving the appearance, layout and usability of existing websites.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <i class="fas fa-tools"></i>
+                        <h3>Website Maintenance</h3>
+                        <p>Updating website content, fixing frontend issues and improving presentation.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section-heading">
+                    <span>Selected work</span>
+                    <h2>My Projects</h2>
+                    <p>A selection of personal, academic and collaborative projects.</p>
+                </div>
+
+                <div class="project-grid">
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="pat-store img.webp" alt="Pat Store project preview">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-type">E-commerce</span>
+                            <h3>Pat Store</h3>
+                            <p>A fashion e-commerce project designed to showcase products and provide a smooth shopping experience.</p>
+                            <div class="project-tags">
+                                <span>React</span><span>CSS</span><span>JavaScript</span>
+                            </div>
+                            <a href="https://github.com/Pat112785/Pat-Store" target="_blank" rel="noopener noreferrer" class="project-link">View Project <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="Pat-homes img.webp" alt="House Listing Website preview">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-type">Web Development</span>
+                            <h3>House Listing Website</h3>
+                            <p>A property listing website concept for presenting houses and helping users explore available properties.</p>
+                            <div class="project-tags">
+                                <span>React</span><span>CSS</span><span>JavaScript</span>
+                            </div>
+                            <a href="https://github.com/Pat112785" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="Visitors img.webp" alt="VAMS project preview">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-type">Team Project</span>
+                            <h3>VAMS Software</h3>
+                            <p>A Visitor Attendance Management System concept for managing expected visitors and improving visitor registration.</p>
+                            <div class="project-tags">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                            </div>
+                            <a href="https://github.com/Pat112785" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="Chocolate img.webp" alt="Chocolate website preview">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-type">Team Project</span>
+                            <h3>Chocolate Website</h3>
+                            <p>A product-focused website concept presenting chocolate products through an appealing frontend design.</p>
+                            <div class="project-tags">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                            </div>
+                            <a href="https://github.com/Pat112785" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="Restaurant img.webp" alt="Restaurant website preview">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-type">Team Project</span>
+                            <h3>Restaurant Website</h3>
+                            <p>A restaurant website concept designed to present meals, restaurant information and an inviting online experience.</p>
+                            <div class="project-tags">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                            </div>
+                            <a href="https://github.com/Pat112785" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="Church-analysis img.webp" alt="Church website analysis preview">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-type">Team Analysis</span>
+                            <h3>Church Website Analysis</h3>
+                            <p>A team project involving the analysis of an existing church website and presenting ideas to improve its administrative flow.</p>
+                            <div class="project-tags">
+                                <span>Research</span><span>Analysis</span><span>Presentation</span>
+                            </div>
+                            <a href="https://github.com/Pat112785" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- <h3 class="practice-heading">Smaller Practice Projects</h3>
+
+                <div class="project-grid practice-grid">
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/quiz-app.jpg" alt="Quiz application preview">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-type">Practice Project</span>
+                            <h3>Quiz App</h3>
+                            <p>An interactive quiz application for answering questions and displaying results.</p>
+                            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <a href="https://github.com/Pat112785" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/calculator.jpg" alt="Calculator project preview">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-type">Practice Project</span>
+                            <h3>Calculator</h3>
+                            <p>A simple calculator built to practise JavaScript logic and user interaction.</p>
+                            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <a href="https://github.com/Pat112785" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/music-player.jpg" alt="Music player project preview">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-type">Practice Project</span>
+                            <h3>Music Player</h3>
+                            <p>A frontend music player interface for practising audio controls and interactive layouts.</p>
+                            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <a href="https://github.com/Pat112785" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/grading-system.jpg" alt="Student grading system preview">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-type">Practice Project</span>
+                            <h3>Student Grading System</h3>
+                            <p>A simple application concept for processing student scores and displaying grades.</p>
+                            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                            <a href="https://github.com/Pat112785" target="_blank" rel="noopener noreferrer" class="project-link">View on GitHub <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </article>
+
+                </div> -->
+
+                <div class="projects-footer">
+                    <a href="https://github.com/Pat112785" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                        See More on GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section class="experience section" id="experience">
+            <div class="container">
+                <div class="section-heading">
+                    <span>My journey</span>
+                    <h2>Experience & Learning</h2>
+                    <p>Practical experience gained through training and project work.</p>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-top">
+                        <div>
+                            <h3>Software Development Trainee</h3>
+                            <h4>Sysoft Consultants Limited</h4>
+                        </div>
+                        <span class="experience-date">May – August 2026</span>
+                    </div>
+
+                    <p>
+                        Completed industrial training focused mainly on software
+                        development and frontend web development.
+                    </p>
+
+                    <ul>
+                        <li>Worked with HTML, CSS and JavaScript to build web interfaces.</li>
+                        <li>Practised React and component-based frontend development.</li>
+                        <li>Used Git and GitHub for version control and collaboration.</li>
+                        <li>Participated in individual and team-based website projects.</li>
+                        <li>Improved problem-solving, debugging and communication skills.</li>
+                    </ul>
+                </div>
+
+                
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact-section section" id="contact">
+            <div class="container">
+                <div class="section-heading">
+                    <span>Let's work together</span>
+                    <h2>Get In Touch</h2>
+                    <p>Have a project, opportunity or idea? I'd be happy to hear from you.</p>
+                </div>
+
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Let's build something great.</h3>
+                        <p>
+                            Whether you need a website, a landing page or frontend
+                            development support, feel free to reach out.
+                        </p>
+
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <span>patrickgodson520@gmail.com</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fas fa-location-dot"></i>
+                            <div>
+                                <strong>Location</strong>
+                                <span>Nigeria</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <div>
+                                <strong>GitHub</strong>
+                                <span>github.com/Pat112785</span>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://github.com/Pat112785" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+
+                        <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <a href="#home" class="logo">Patrick<span>.</span></a>
+            <p>Designed and developed by Patrick Godson.</p>
+            <p class="copyright">&copy; <span id="currentYear"></span> Patrick Godson. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
